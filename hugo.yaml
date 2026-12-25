@@ -7,9 +7,9 @@
 
 # 站点对外访问地址：自定义域名 + 结尾斜杠。
 # 这里必须和 GitHub Pages 的自定义域名一致，否则线上 CSS/JS/图片会 404。
-baseURL: https://doomer.dpdns.org/
+baseURL: https://blog.lunadark.cn/
 
-title: My New Hugo Project
+title: My Site
 theme: ["PaperMod"]
 
 # --- 语言 ---------------------------------------------------------------
@@ -61,7 +61,7 @@ markup:
       passthrough:
         enable: true
         delimiters:
-          block: [['\[', '\]'], ['$$', '$$']]
+          block: [['\[', '\]'], ["$$", "$$"]]
           inline: [['\(', '\)']]
   highlight:
     # PaperMod 的代码高亮依赖 CSS class，必须为 false（Hugo 默认是 true）。
